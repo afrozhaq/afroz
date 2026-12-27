@@ -522,48 +522,6 @@
       ]
     },
     {
-      "id": "s1791799910920",
-      "league": "nhl",
-      "gameId": "",
-      "away": "WILD",
-      "home": "GOLDEN KNIGHTS ",
-      "title": "Wild at Golden Knights ",
-      "poster": "",
-      "startsAt": 1791849600000,
-      "endsAt": 0,
-      "links": [
-        {
-          "label": "Server 1",
-          "subtitle": "Live",
-          "url": "https:\/\/edgestream2.pro\/hls\/lmdsjkfgv52.m3u8?|Referer=https:\/\/streame.center&Origin=https:\/\/streame.center&User-agent=Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/134.0.0.0 Safari\/537.36 Edg\/134.0.0.0",
-          "type": "hls",
-          "rewarded": false
-        },
-        {
-          "label": "Server 2",
-          "subtitle": "Live",
-          "url": "https:\/\/embed.st\/embed\/admin\/ppv-vegas-golden-knights-vs-minnesota-wild\/1",
-          "type": "hls",
-          "rewarded": false,
-          "tokenApi": {
-            "type": "embed",
-            "api": "https:\/\/embed.st\/embed\/admin\/ppv-vegas-golden-knights-vs-minnesota-wild\/1"
-          }
-        },
-        {
-          "label": "Server 3",
-          "subtitle": "Live",
-          "url": "https:\/\/taifood-blog.asia\/embed\/nhl\/2026-10-12\/vgk-min",
-          "type": "hls",
-          "rewarded": false,
-          "tokenApi": {
-            "type": "embed",
-            "api": "https:\/\/taifood-blog.asia\/embed\/nhl\/2026-10-12\/vgk-min"
-          }
-        }
-      ]
-    },
-    {
       "id": "s1791799956378",
       "league": "nba",
       "gameId": "",
